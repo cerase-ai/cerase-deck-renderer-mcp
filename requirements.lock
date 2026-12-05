@@ -97,7 +97,7 @@ typing-inspection==0.4.2
     #   mcp
     #   pydantic
     #   pydantic-settings
-uv==0.13.5
+uv==0.13.13
     # via -r requirements.txt
 uvicorn==0.49.0
     # via
