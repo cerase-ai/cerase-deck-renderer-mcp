@@ -9,6 +9,7 @@
   "install": {
     "image": "ghcr.io/cerase-ai/cerase-deck-renderer-mcp:latest"
   },
+  "hosts": ["*"],
   "auth": {
     "kind": "none",
     "credential_scope": "tenant"
